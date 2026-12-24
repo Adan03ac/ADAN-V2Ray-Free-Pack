@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T03:12:05.302046+00:00",
-  "total": 19425,
+  "updated_at_utc": "2026-12-24T11:23:53.222704+00:00",
+  "total": 19504,
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/EEvanescence/4Diana/main/AllConfigsSub.txt",
@@ -17,8 +17,8 @@
     {
       "source": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "status": "ok",
-      "parsed": 8189,
-      "added": 8189
+      "parsed": 8268,
+      "added": 8268
     }
   ],
   "warning": null
