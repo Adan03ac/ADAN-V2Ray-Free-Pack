@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-26T05:43:11.479375+00:00",
-  "total": 20475,
+  "updated_at_utc": "2026-12-26T12:52:27.298828+00:00",
+  "total": 16555,
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/EEvanescence/4Diana/main/AllConfigsSub.txt",
       "status": "ok",
-      "parsed": 11872,
-      "added": 11872
+      "parsed": 8041,
+      "added": 8041
     },
     {
       "source": "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.1.txt",
@@ -17,8 +17,8 @@
     {
       "source": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "status": "ok",
-      "parsed": 8303,
-      "added": 8303
+      "parsed": 8214,
+      "added": 8214
     }
   ],
   "warning": null
